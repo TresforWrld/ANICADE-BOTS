@@ -8,6 +8,10 @@ const { makeTelegram } = require('./lib/telegram');
 const { makeFlow } = require('./lib/flow');
 const { startPairing } = require('./lib/pairing');
 
+// Never die silently on a stray rejection/exception from pairing or polling.
+process.on('unhandledRejection', (e) => console.error('[UNHANDLED]', e?.message || e));
+process.on('uncaughtException', (e) => console.error('[UNCAUGHT]', e?.message || e));
+
 const token = process.env.TELEGRAM_BOT_TOKEN;
 if (!token) {
   console.error('TELEGRAM_BOT_TOKEN missing. Create the bot with @BotFather on Telegram (/newbot), then set the token in the environment.');
