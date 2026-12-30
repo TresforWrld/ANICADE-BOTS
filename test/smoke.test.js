@@ -39,7 +39,12 @@ function fakeBaileys({ linkAfterCode = true } = {}) {
     },
   };
   return {
-    makeWASocket: () => sock,
+    makeWASocket: () => {
+      // Real Baileys emits a QR once the registration handshake is ready;
+      // the pairing engine waits for that signal before requesting a code.
+      setTimeout(() => handlers['connection.update']?.({ qr: 'mock-qr' }), 5);
+      return sock;
+    },
     useMultiFileAuthState: async (dir) => {
       fs.mkdirSync(dir, { recursive: true });
       fs.writeFileSync(path.join(dir, 'creds.json'),
