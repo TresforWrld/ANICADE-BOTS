@@ -8,14 +8,15 @@ By **TresforWrld / ANICADE TECH** · Powered by ANICADE™ TECH
 ## How it works (user flow)
 
 1. User opens the Telegram bot and taps **/start**.
-2. Picks a bot: 🤖 **TRESFOR-XD** or 💼 **BUSINESS-MODE**.
-3. Sends their WhatsApp number with country code (e.g. `260977123456`).
-4. Bot replies with an 8-character **pairing code** (`TRES-FOR2` / `BUSI-NESS`).
-5. User enters it on WhatsApp: **Settings → Linked Devices → Link a device →
+2. Follows the required **ANICADE Tech** channel (https://t.me/anicade_tech) and taps **I have followed** (verified via Telegram when the bot is a channel admin; otherwise honest self-confirm).
+3. Picks a bot: 🤖 **TRESFOR-XD** or 💼 **BUSINESS-MODE**.
+4. Sends their WhatsApp number with country code (e.g. `260977123456`).
+5. Bot replies with an 8-character **pairing code** (`TRES-FOR2` / `BUSI-NESS`).
+6. User enters it on WhatsApp: **Settings → Linked Devices → Link a device →
    "Link with phone number instead"**.
-6. Bot detects the link and sends the **SESSION_ID** (tap to copy) plus
+7. Bot detects the link and sends the **SESSION_ID** (tap to copy) plus
    step-by-step free **KataBump** deploy instructions for that bot.
-7. User deploys with `SESSION_ID` in the environment and tests (`.menu` /
+8. User deploys with `SESSION_ID` in the environment and tests (`.menu` /
    `.business`).
 
 Security: one active pairing per chat, rate limits per number/chat, 10-minute
