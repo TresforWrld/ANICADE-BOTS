@@ -1,1 +1,21 @@
-{"author":"TresforWrld (ANICADE TECH)","dependencies":{"@whiskeysockets/baileys":"^7.3.1","https-proxy-agent":"^9.1.2","pino":"^8.21.0"},"description":"ANICADE Bots — Telegram bot for linking ANICADE WhatsApp bots (TRESFOR-XD, BUSINESS-MODE, future bots)","engines":{"node":">=18"},"license":"MIT","main":"index.js","name":"anicade-bots","scripts":{"start":"node index.js","test":"node test/smoke.test.js"},"version":"1.0.0"}
+{
+  "author": "TresforWrld (ANICADE TECH)",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.3.1",
+    "https-proxy-agent": "^9.1.2",
+    "pino": "^8.21.0"
+  },
+  "description": "ANICADE Bots \u2014 link ANICADE WhatsApp bots (TRESFOR-XD, BUSINESS-MODE) via Telegram or the web linking site",
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "main": "index.js",
+  "name": "anicade-bots",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test/smoke.test.js",
+    "web": "node web.js"
+  },
+  "version": "1.0.0"
+}

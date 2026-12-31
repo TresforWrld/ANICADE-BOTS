@@ -57,3 +57,9 @@ TRESFOR-XD already does; BUSINESS-MODE support is in its `index.js`.
 - Pairing uses Baileys `requestPairingCode`, same proven engine as the
   TRESFOR-XD linking site, including the restart-required (515) reconnect.
 - `npm test` runs mocked end-to-end tests (Telegram + WhatsApp faked).
+
+## Web linking site (no Telegram needed)
+`npm run web` (PORT env, default 8080) serves a page where anyone picks a bot,
+enters their WhatsApp number, gets a pairing code, links on WhatsApp, and
+receives their SESSION_ID + KataBump deploy steps. Deploy this repo on
+KataBump (Node.js, start command `node web.js`) to host it publicly.
