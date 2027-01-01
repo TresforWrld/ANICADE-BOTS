@@ -79,7 +79,7 @@ ol{padding-left:20px;line-height:1.65;color:#d7ecf7}textarea{width:100%;height:1
 <ol id="deploy"></ol>
 <button class="ghost" onclick="location.reload()">Link another number</button>
 </div>
-<p class="foot">© ANICADE TECH · <a href="https://anicadetech.xyz/bots">anicadetech.xyz/bots</a></p>
+<p class="foot">© 2027 ANICADE TECH · <a href="https://anicadetech.xyz/bots">anicadetech.xyz/bots</a></p>
 </div><script>
 const $=id=>document.getElementById(id);let timer=null;
 $('go').onclick=async()=>{
